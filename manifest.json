@@ -2,7 +2,7 @@
 	"id": "book-search-covers",
 	"name": "Book Search + Covers",
 	"minAppVersion": "1.5.7",
-	"description": "Search books and create notes from a template, with high-resolution covers.",
+	"description": "Find books by title, author or ISBN as you type, and create notes from your template with high-resolution covers.",
 	"author": "lksrpp",
 	"authorUrl": "https://github.com/lksrpp",
 	"isDesktopOnly": false,

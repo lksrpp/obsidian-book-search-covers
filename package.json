@@ -1,7 +1,7 @@
 {
 	"name": "book-search-covers",
 	"version": "1.3.0",
-	"description": "Search books and create notes from a template, with high-resolution covers.",
+	"description": "Find books by title, author or ISBN as you type, and create notes from your template with high-resolution covers.",
 	"main": "main.js",
 	"scripts": {
 		"dev": "node esbuild.config.mjs",
