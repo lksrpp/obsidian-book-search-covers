@@ -1,6 +1,6 @@
 # Book Search + Covers
 
-Book notes from your own template, with covers sharp enough for a gallery view.
+An [Obsidian](https://obsidian.md/) plugin that turns your book notes into a bookshelf. Search for a book, pick it, and get a note from your own template with a sharp, high-resolution cover.
 
 <!-- TODO: screenshot of a Bases gallery with covers -->
 
