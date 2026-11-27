@@ -4,9 +4,9 @@ An [Obsidian](https://obsidian.md/) plugin that turns your book notes into a boo
 
 <!-- TODO: screenshot of a Bases gallery with covers -->
 
-## Why another book plugin?
+## Why another book search plugin?
 
-I used [Book Search](https://github.com/anpigon/obsidian-book-search-plugin) for a while, but it's no longer maintained, and I wanted high-quality covers in my notes. So I built this one.
+I used [Book Search](https://github.com/anpigon/obsidian-book-search-plugin) for a while, but it's no longer maintained, and I wanted high-quality covers in my notes. The other book plugins I tried felt dated and clunky, especially on mobile. So I built one that's quick to use on desktop and phone, with covers that look good in a gallery view.
 
 ## What's different
 
