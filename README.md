@@ -10,7 +10,7 @@ I used [Book Search](https://github.com/anpigon/obsidian-book-search-plugin) for
 
 ## What's different
 
-- **One window, live results.** Type a title, author or ISBN and results show up as you type, with covers.
+- **Live search with covers.** Type a title, author or ISBN and results show up as you type.
 - **Big covers.** 800×800 or larger, instead of the usual small thumbnails.
 - **Link or download.** Keep the cover as a URL, or save it in your vault so your library works offline.
 - **Your template.** You decide everything, from frontmatter to file name. Works with Templater.
