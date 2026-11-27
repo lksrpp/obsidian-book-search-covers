@@ -27,7 +27,7 @@ Find a new book and add it to your Obsidian library.
 ![Adding a new book note](docs/assets/new-book-note.gif)
 
 1. Click the book ribbon icon or run the **New book note** command.
-2. Type a title, an author, an ISBN, or a mix. Results appear as you type.
+2. Type a title, an author, or both, or paste an ISBN. Results appear as you type.
 3. Pick a result. The note is created from your template in your note folder and opens right away. If a note for the book already exists, you're asked first.
 
 ## Getting started
