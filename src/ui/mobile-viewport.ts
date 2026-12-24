@@ -69,7 +69,7 @@ export function trackKeyboardViewport(modal: Modal): () => void {
 		// Only blur a genuinely focused field. Once the keyboard is down
 		// activeElement falls back to <body>, and touchmove fires continuously
 		// during a drag — guard so we don't call blur() on body every frame.
-		if (active instanceof HTMLElement && active !== activeDocument.body) {
+		if (active?.instanceOf(HTMLElement) && active !== activeDocument.body) {
 			active.blur();
 		}
 	};

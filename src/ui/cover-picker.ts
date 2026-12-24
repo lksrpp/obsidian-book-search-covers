@@ -91,7 +91,7 @@ export class CoverPickerModal extends Modal {
 		this.scope.register([], "ArrowUp", (e) => this.move(e, -this.columns()));
 		this.scope.register([], "Enter", (e) => {
 			// The URL input handles its own Enter.
-			if (e.target instanceof HTMLInputElement) return;
+			if (e.targetNode?.instanceOf(HTMLInputElement)) return;
 			if (this.selected < 0) return;
 			e.preventDefault();
 			this.pickAt(this.selected);
@@ -164,7 +164,7 @@ export class CoverPickerModal extends Modal {
 
 	private move(e: KeyboardEvent, delta: number): void {
 		// Leave the caret keys alone while typing in the URL input.
-		if (e.target instanceof HTMLInputElement) return;
+		if (e.targetNode?.instanceOf(HTMLInputElement)) return;
 		if (this.candidates.length === 0) return;
 		e.preventDefault();
 		const next =
