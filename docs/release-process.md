@@ -22,11 +22,18 @@ Users install exactly three files, attached as assets to a GitHub release: `main
    ```
 
 3. The `release.yml` GitHub Action triggers on the tag: it runs the tests, builds, and creates a **draft** release with the three assets attached.
-4. Review the draft at GitHub → Releases, add release notes, and **publish**. Nothing is visible to users until this step.
+4. Write the release notes into the draft once the workflow has finished. When Claude cuts the release, it does this without being asked:
+
+   ```bash
+   gh release edit 1.3.1 --notes-file notes.md
+   ```
+
+   Write for users, not developers: what changed for them, which settings or template variables are involved, and whether they need to do anything. Cover everything since the previous tag (`git log 1.3.0..1.3.1`), but leave out internal changes such as dependency updates. Past releases show the style.
+5. Review the draft at GitHub → Releases and **publish**. Nothing is visible to users until this step.
 
 ### From the GitHub UI
 
-Without a local checkout, steps 2–4 can happen in the browser instead:
+Without a local checkout, steps 2–5 can happen in the browser instead:
 
 1. Bump `version` in `manifest.json`, `package.json` and `package-lock.json` (both `version` fields at the top), and add the version to `versions.json`, all on `main`.
 2. GitHub → Releases → *Draft a new release*. Under *Choose a tag*, type the new version (no `v` prefix) to create it on publish, target `main`. Add the release notes and **publish**.
